@@ -1,1 +1,1 @@
-# otp-gateway
+# otpgateway
